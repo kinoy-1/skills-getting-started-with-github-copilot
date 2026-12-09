@@ -142,3 +142,7 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-list { margin: 8px 0 0 18px; }
+.participants-list li { margin: 4px 0; }
+.delete-participant { border: none; background: none; cursor: pointer; margin-left: 6px; }
